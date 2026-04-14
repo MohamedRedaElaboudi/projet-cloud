@@ -1,0 +1,9 @@
+{
+  "watch": ["."],
+  "ext": "js,json",
+  "ignore": [
+    "frontend/*",
+    "node_modules/*",
+    ".git/*"
+  ]
+}
